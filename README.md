@@ -1,10 +1,50 @@
+![Magpie: copy it once, find it again whenever you need it](docs/pictures/banner.png)
+
 # Magpie
 
-<img src="docs/icon.png" width="96" alt="Magpie's icon">
+[![Tests](https://github.com/Jashuvo/magpie-mac/actions/workflows/ci.yml/badge.svg)](https://github.com/Jashuvo/magpie-mac/actions)
+![macOS: 14 or later](https://img.shields.io/badge/macOS-14_or_later-black)
+![Rust: Apple controls](https://img.shields.io/badge/Rust-Apple_controls-b7410e)
+![Chips: Apple and Intel](https://img.shields.io/badge/Chips-Apple_and_Intel-555)
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue)](LICENSE)
 
-A clipboard history for the Mac that you use without leaving the keyboard. Hold **⌘**, tap **V** to go through what you copied, let go to paste. A quick ⌘V stays the ordinary paste.
+[Screenshots](#screenshots) · [What it does](#what-it-does) · [Status](#status) · [Privacy](#privacy) · [Build it](#build-it)
 
-Written in Rust on Apple's own controls. No account, no statistics, no subscription.
+A clipboard history for the Mac that you use without leaving the keyboard. Hold **⌘**, tap **V** to go through what you copied, let go to paste. A quick ⌘V stays the ordinary paste. No account, no statistics, no subscription.
+
+| Who it is for | What you get |
+|---|---|
+| You copy a second thing and lose the first | The last 500 copies, one key away |
+| You fill in forms from emails and invoices | Just the total, the date or the address, picked out for you |
+| You worry what a clipboard app keeps | An encrypted history on your own Mac, and no copies that password managers mark as private |
+
+## How it works
+
+```mermaid
+flowchart LR
+  A[You copy something] --> B{Marked private?}
+  B -- yes --> C[Not kept]
+  B -- no --> D[(Encrypted history<br/>on this Mac)]
+  D --> E[Hold ⌘, tap V] --> F[Let go: pasted]
+```
+
+## Screenshots
+
+### The list, while you hold ⌘
+
+![The list over another window, with a copied sentence picked](docs/pictures/1-list.png)
+
+### Paste just one part
+
+![An invoice text split into its total, number and date](docs/pictures/2-one-part.png)
+
+### The whole history
+
+![The history window with kinds and collections on the left](docs/pictures/3-history.png)
+
+![The history window in dark colours](docs/pictures/4-history-dark.png)
+
+These are Magpie's own windows on a Mac, showing made-up copies. **Help > Save Pictures of Magpie…** makes the same set on your Mac.
 
 ## What it does
 
@@ -31,7 +71,7 @@ Written in Rust on Apple's own controls. No account, no statistics, no subscript
 
 Please read this before you rely on it.
 
-- **3.1.0, the version here,** passes its 101 tests and builds with Apple's tools on macOS 27, for Apple chips and Intel. Nobody has opened it on a real Mac yet.
+- **3.1.0, the version here,** passes its 101 tests and builds with Apple's tools on macOS 27, for Apple chips and Intel. Its windows have been opened on one Mac with macOS 27, in a test copy with made-up data, which is where the pictures come from. Nobody has used it for real work yet, so its keys, pasting and clipboard watching are not checked.
 - **3.0.3** ran on one Mac with an Apple chip and macOS 27.
 - Nobody has tried it on an Intel Mac or on macOS 14, 15 or 26, though it is built to run there.
 
