@@ -71,7 +71,7 @@ These are Magpie's own windows on a Mac, showing made-up copies. **Help > Save P
 
 Please read this before you rely on it.
 
-- **3.1.0, the version here,** passes its 101 tests and builds with Apple's tools on macOS 27, for Apple chips and Intel. Its windows have been opened on one Mac with macOS 27, in a test copy with made-up data, which is where the pictures come from. Nobody has used it for real work yet, so its keys, pasting and clipboard watching are not checked.
+- **3.1.0, the version here,** passes its 101 tests and builds with Apple's tools on macOS 27, for Apple chips and Intel. It has been in daily use on one Mac with an Apple chip and macOS 27 since 30 December 2026, and its log shows no crash. That is one Mac and a few days, so expect rough edges.
 - **3.0.3** ran on one Mac with an Apple chip and macOS 27.
 - Nobody has tried it on an Intel Mac or on macOS 14, 15 or 26, though it is built to run there.
 
