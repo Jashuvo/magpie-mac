@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="143 186 744 744">
+  <defs><mask id="m"><rect x="0" y="0" width="1024" height="1024" fill="white"/>
+    <circle cx="640" cy="350" r="36" fill="black"/>
+    <path d="M476 530 C 540 476 648 498 652 566 C 600 606 510 600 428 578 C 442 560 456 546 476 530 Z" fill="black"/>
+  </mask></defs>
+  <g mask="url(#m)">
+    <path d="M476 620 L230 830" stroke="black" stroke-width="112" stroke-linecap="round"/>
+    <path d="M500 406 C 372 476 330 590 396 684 C 464 780 626 786 698 690 C 758 612 756 488 726 406 Z"/>
+    <circle cx="596" cy="380" r="150"/>
+    <path d="M700 312 L 832 372 Q 848 384 832 394 L 700 440 Z" stroke="black" stroke-width="18" stroke-linejoin="round"/>
+  </g>
+</svg>
